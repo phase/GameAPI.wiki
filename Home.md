@@ -1,0 +1,1 @@
+Welcome to the GameAPI wiki! Here you can find docs on how to use GameAPI, as well as make your own games!
